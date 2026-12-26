@@ -18,4 +18,4 @@ Sitio personal donde documento proyectos, laboratorios y writeups de seguridad o
 ## Contacto
 
 - GitHub: [@0x4cr](https://github.com/0x4cr)
-- LinkedIn: [Alejandro Castañeda Reyes](https://linkedin.com/in/alejandro-castañeda-reyes-4aab34371
+- LinkedIn: [Alejandro Castañeda Reyes](https://linkedin.com/in/alejandro-castañeda-reyes-4aab34371)
