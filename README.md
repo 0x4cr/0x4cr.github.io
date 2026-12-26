@@ -10,10 +10,6 @@ Sitio personal donde documento proyectos, laboratorios y writeups de seguridad o
 - Writeups de explotación y post-explotación
 - Notas de aprendizaje sobre Windows Server, Kerberos y pentesting
 
-## Proyecto destacado
-
-**Laboratorio AD vulnerable**: Domain Controller con Windows Server 2022 y dos equipos Windows 10, con una cadena de vulnerabilidades encadenadas, construido en VMware y documentado paso a paso para que sea replicable.
-
 ## Stack
 
 - [Jekyll](https://jekyllrb.com/) con el tema [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
